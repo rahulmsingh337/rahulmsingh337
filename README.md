@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rahulmsingh337/rahulmsingh337/main/github-banner.png" />
+</p>
+
 # Rahul Singh – SAP ABAP Lead Consultant
 
 SAP ABAP Lead Consultant with 5+ years of enterprise experience specializing in SAP S/4HANA migration, HANA remediation, ABAP Cloud, RAP (RESTful ABAP Programming Model), CDS Views, and OData V4 development. Proven expertise in delivering high‑performance, clean‑core compliant SAP solutions for global clients.
