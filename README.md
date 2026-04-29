@@ -19,7 +19,7 @@ Results‑driven SAP ABAP Lead Consultant with extensive hands‑on experience a
 
 ---
 
-## Core Skills & Keywords (ATS Optimized)
+## Core Skills & Keywords 
 
 **SAP ABAP**
 - ABAP 7.5, Object‑Oriented ABAP (OO ABAP)
