@@ -125,7 +125,7 @@ Results‑driven SAP ABAP Lead Consultant with extensive hands‑on experience a
 
 ## Portfolio & Contact
 
-🌐 Portfolio: https://rahulsinghsap.netlify.app  
+🌐 Portfolio: https://rahulsinghsap.vercel.app  
 💼 LinkedIn: https://linkedin.com/in/rahul-singh-sap-abap  
 📸 Instagram: https://www.instagram.com/squatile3375/  
 💬 WhatsApp: https://wa.me/918989805836  
