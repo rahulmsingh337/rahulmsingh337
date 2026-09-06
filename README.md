@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rahulmsingh337/rahulmsingh337/main/github-banner.jpg" />
+  <img src="https://raw.githubusercontent.com/rahulmsingh337/rahulmsingh337/main/Git_ban.png" />
 </p>
 
 # Rahul Singh – SAP ABAP Lead Consultant
