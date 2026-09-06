@@ -29,11 +29,10 @@ SAP ABAP Lead Consultant with 5+ years across Accenture and Infosys, specializin
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rahulmsingh337&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulmsingh337&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://streak-stats.demolab.com/?user=rahulmsingh337&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rahulmsingh337&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://img.shields.io/github/followers/rahulmsingh337?label=Followers&style=for-the-badge&color=1B3A5C&logo=github&logoColor=white" alt="Followers"/>
 </p>
 
 ---
